@@ -1,0 +1,17 @@
+[Unit]
+Description=JobHunter Internship Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rudra
+WorkingDirectory=/home/rudra/dev/playground/jobhunter
+ExecStart=/usr/bin/python3 /home/rudra/dev/playground/jobhunter/main.py
+Restart=on-failure
+RestartSec=30
+StandardOutput=append:/home/rudra/dev/playground/jobhunter/logs/agent.log
+StandardError=append:/home/rudra/dev/playground/jobhunter/logs/agent.log
+
+[Install]
+WantedBy=multi-user.target

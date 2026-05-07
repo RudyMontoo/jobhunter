@@ -1,0 +1,27 @@
+# RESUME — Rudra (base version, agent tailors per role)
+
+## Profile
+Final-year CS/Engineering student | Meerut, India
+Focus: ML systems, embedded dev, full-stack, mobile apps
+
+## Projects
+- **FallGuard** — Proactive fall detection for elderly using ESP32 + MPU6050 + MediaPipe CV + IsolationForest ML + React Native + Firebase. Hackathon project, 3-member team.
+- **TaskFlow (Flutter)** — Full-featured task management app (single-file), animated UI, academic report.
+- **Car-Sharing Startup Concept** — Biometric unlock, route-deviation auto-stop, post-trip payment lock.
+- **VEDA** — [Add description]
+
+## Skills
+Python, Flutter, React Native, Firebase, ESP32, Arduino, MediaPipe, Edge Impulse (TinyML), FastAPI,
+Computer Vision, Machine Learning, IsolationForest, CSMA/CD, Subnetting, Git, REST APIs
+
+## Education
+B.Tech Computer Science/Engineering — [Your college], Meerut
+CGPA: [Your CGPA] | Expected graduation: [Year]
+
+## Achievements
+- Hackathon participant — FallGuard (7-day sprint, shipped full working prototype)
+- Open-book practical exam — Task Management App (Flutter, full academic report)
+
+## Links
+GitHub: github.com/RudyMontoo
+LinkedIn: [your LinkedIn]

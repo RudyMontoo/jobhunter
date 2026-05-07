@@ -1,0 +1,157 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{4pt}
+
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1\vspace{-1pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & \small #2 \\
+  \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.1in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]\vspace{-1pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%=============================================================
+\begin{document}
+%=============================================================
+
+%----------HEADER----------
+\begin{center}
+  {\LARGE \textbf{Rudra Sharma}}\\[4pt]
+  \small
+  +91-7355039475 $|$
+  \href{mailto:rudraeng27@gmail.com}{rudraeng27@gmail.com} $|$
+  Ghaziabad, Uttar Pradesh, India $|$
+  \href{https://linkedin.com/in/rudra-sharma-78628232b}{LinkedIn} $|$
+  \href{https://github.com/RudyMontoo}{GitHub} $|$
+  \href{https://leetcode.com/u/RudyMontoo/}{LeetCode}
+\end{center}
+
+\vspace{-2pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {KIET Group of Institutions -- Delhi-NCR}{2024 -- 2028}
+    {Bachelor of Technology in Computer Science and Engineering}{CGPA: 8.56/10}
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.1in,label={},itemsep=2pt]
+  \small\item{
+    \textbf{Languages:} Python, Java, C, SQL, TypeScript, JavaScript \\[3pt]
+    \textbf{Frameworks:} FastAPI, Next.js, PyTorch, TensorFlow, Scikit-Learn, LangChain \\[3pt]
+    \textbf{AI/ML:} Large Language Models (LLMs), RAG, Agentic AI, MCP (Model Context Protocol), Computer Vision, Semantic Search, REST APIs, Microservices, Data Pipelines \\[3pt]
+    \textbf{Cloud \& Tools:} Git, Docker, Vertex AI, BigQuery, Google Cloud Run, AWS, System Design, Algorithms
+  }
+\end{itemize}
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{VEDA -- Venture Evaluation and Due Diligence Agent}
+     \textnormal{(Vertex AI, Gemini 2.5 Flash, FastAPI, MCP, BigQuery)} -- Individual}{Mar -- Apr 2026}
+  \resumeItemListStart
+    \resumeItem{\textbf{Top 100 -- Google Cloud Gen AI Academy APAC 2026}; reduced M\&A due diligence from 6--12 weeks to under 5 minutes via a production-deployed multi-agent system on Google Cloud Run.}
+    \resumeItem{Architected a \textbf{6-agent async pipeline} (Code Auditor, Regulatory Scout, Market Analyst, Executive Summary, Competitor Intelligence, News Sentiment) using Gemini 2.5 Flash; integrated \textbf{10 Google Cloud services} including Vertex AI Search (RAG), Natural Language API, Vertex AI Embeddings, BigQuery, and Secret Manager.}
+    \resumeItem{Built a \textbf{Deal Intelligence Layer} -- Investment Score (0--100, A+ to F grade), NL API sentiment, startup similarity via Vertex Embeddings, and Document AI pitch deck parser.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Yojna Setu -- AI Government Scheme Assistant}
+     \textnormal{(Gemini 2.0 Flash, LangChain, ChromaDB, React)} -- Group, 4 Members}{2026}
+  \resumeItemListStart
+    \resumeItem{Conversational AI covering \textbf{419 government schemes across 22 Indian languages}; multi-turn eligibility agent using LangChain + ChromaDB RAG dynamically re-ranks schemes by eligibility score and auto-generates document checklists.}
+    \resumeItem{Bidirectional \textbf{voice pipeline} (Sarvam STT/TTS + Whisper fallback) with auto regional dialect detection and a PII masker intercepting Aadhaar, PAN, and phone numbers before LLM calls.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{TheUIStrikesBack}
+     \textnormal{(Next.js 15, TypeScript, Tambo AI SDK)} -- Group, 2 Members}{Jan -- Feb 2026}
+  \resumeItemListStart
+    \resumeItem{Built an AI-powered healthcare platform using \textbf{Tambo AI SDK} to orchestrate autonomous agents for real-time clinical summarization and analytics; achieved a \textbf{98/100} Lighthouse performance score.}
+    \resumeItem{Designed and standardized a reusable component library in \textbf{Next.js 15 and Tailwind CSS}, reducing review cycles and improving maintainability across the team.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{SignEase}
+     \textnormal{(PyTorch, FastAPI, MediaPipe)} -- Group, 2 Members}{Oct -- Nov 2025}
+  \resumeItemListStart
+    \resumeItem{Built a real-time ASL-to-text accessibility system; optimized \textbf{PyTorch} inference reducing latency by 300ms, achieving \textbf{95\% accuracy} and load-tested to \textbf{50 concurrent users} via FastAPI.}
+    \resumeItem{Developed a computer vision pipeline using \textbf{MediaPipe} hand landmarks for feature extraction; implemented model versioning and staged release practices.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Car Damage Detection System}
+     \textnormal{(TensorFlow, ResNet50, FastAPI)} -- Individual}{Jan 2026}
+  \resumeItemListStart
+    \resumeItem{Fine-tuned \textbf{ResNet50} via transfer learning achieving \textbf{92\% precision}; served as a FastAPI microservice with \textbf{100+ images per second} throughput for insurance claim automation.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements and Certifications}
+\begin{itemize}[leftmargin=0.1in,label={},itemsep=3pt]
+  \small\item{
+    \textbf{Hackathons:} Google Cloud Gen AI Academy APAC 2026 -- \textbf{Top 100 across Asia}; built and deployed VEDA, a 6-agent M\&A due diligence system on 10 Google Cloud services; delivered 3+ MVPs in 24-hour generative AI hackathons (2025--2026). \\[3pt]
+    \textbf{Competitive Coding:} LeetCode -- solved \textbf{400+ problems}; ranked in the \textbf{top 15\%} globally. \\[3pt]
+    \textbf{Certifications:} AWS AI Practitioner (2026) $|$ AWS Cloud Practitioner (2026) $|$ Python, SQL and Machine Learning -- Codebasics (2025).
+  }
+\end{itemize}
+
+\end{document}

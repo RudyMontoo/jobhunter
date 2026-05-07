@@ -1,0 +1,25 @@
+Daily at 9:00 AM IST, do the following:
+
+1. Use TinyFish Search to find new postings on the careers pages
+   of the companies in my target list (see config/companies.txt).
+
+2. Filter for roles posted in the last 24 hours.
+
+3. For each new role, use TinyFish Fetch on the URL. Extract:
+   - Title
+   - Location (and remote policy if mentioned)
+   - Stack and required experience
+   - Application URL
+
+4. Match against my resume (config/resume.txt). Score each on:
+   - Stack overlap (40%)
+   - Experience match (30%)
+   - Role seniority (20%)
+   - Company quality (10%)
+
+5. Telegram me the top 5 ranked roles. Format each as:
+   #N | <Company> | <Role> | <Location> | <Stack>
+   Why it fits: <one line>
+   Apply: <URL>
+
+   Reply "apply to #N" to draft the application.

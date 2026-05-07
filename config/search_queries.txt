@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────────
+#  InternHunter — Search Queries
+#  Each line is a TinyFish Search query.
+#  Results are individual listing detail pages (static/SSR) that
+#  TinyFish Fetch can parse into full job descriptions.
+#  Blank lines and lines starting with # are ignored.
+# ─────────────────────────────────────────────────────────────────
+
+# ── Internshala — AI / ML ──
+site:internshala.com internship machine learning Python 2026
+site:internshala.com internship artificial intelligence deep learning 2026
+site:internshala.com internship computer vision PyTorch 2026
+site:internshala.com internship NLP generative AI LLM 2026
+
+# ── Internshala — Backend / Full Stack ──
+site:internshala.com internship backend Python FastAPI 2026
+site:internshala.com internship full stack React Node.js 2026
+site:internshala.com internship software developer 2026
+
+# ── LinkedIn — AI / ML India ──
+site:linkedin.com/jobs internship machine learning AI India 2026
+site:linkedin.com/jobs software engineer intern Python India 2026
+
+# ── Wellfound / AngelList — Startup Internships ──
+site:wellfound.com internship machine learning India
+site:wellfound.com internship software engineer backend India
+
+# ── Unstop — India Internships ──
+site:unstop.com internship machine learning India 2026
+site:unstop.com internship software developer Python India 2026
+
+# ── YC / Workatastartup ──
+site:workatastartup.com internship machine learning 2026
+site:workatastartup.com internship software engineer 2026
+
+# ── Indian Product Companies ──
+site:razorpay.com careers intern software engineer
+site:groww.in careers intern engineer

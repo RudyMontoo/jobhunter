@@ -1,0 +1,6 @@
+config/config.yaml
+output/
+logs/
+__pycache__/
+*.pyc
+.env

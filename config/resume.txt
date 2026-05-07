@@ -1,0 +1,92 @@
+NAME: Rudra Sharma
+EMAIL: rudraeng27@gmail.com
+PHONE: +91-7355039475
+LOCATION: Ghaziabad, Uttar Pradesh, India
+LINKEDIN: https://linkedin.com/in/rudra-sharma-78628232b
+GITHUB: https://github.com/RudyMontoo
+LEETCODE: https://leetcode.com/u/RudyMontoo/
+
+ROLE TARGET: Software Engineer / AI/ML Engineer / Backend Engineer / Full Stack Engineer
+EXPERIENCE LEVEL: Fresher (B.Tech 2024–2028, 1 year of project experience)
+
+---
+
+EDUCATION:
+B.Tech in Computer Science and Engineering
+KIET Group of Institutions, Delhi-NCR | 2024 – 2028
+CGPA: 8.56 / 10
+
+---
+
+TECHNICAL SKILLS:
+
+Languages: Python, Java, C, SQL, TypeScript, JavaScript
+
+Frameworks: FastAPI, Next.js, PyTorch, TensorFlow, Scikit-Learn, LangChain
+
+AI/ML: Large Language Models (LLMs), RAG (Retrieval-Augmented Generation), Agentic AI,
+       Model Context Protocol (MCP), Computer Vision, Semantic Search,
+       REST APIs, Microservices, Data Pipelines
+
+Cloud & Tools: Git, Docker, Vertex AI, BigQuery, Google Cloud Run, AWS,
+               System Design, Algorithms
+
+---
+
+PROJECTS & EXPERIENCE:
+
+1. VEDA — Venture Evaluation and Due Diligence Agent  [Mar – Apr 2026]
+   Stack: Vertex AI, Gemini 2.5 Flash, FastAPI, MCP, BigQuery, Google Cloud Run
+   - Top 100 – Google Cloud Gen AI Academy APAC 2026; reduced M&A due diligence
+     from 6–12 weeks to under 5 minutes via a production-deployed multi-agent system.
+   - Architected a 6-agent async pipeline (Code Auditor, Regulatory Scout, Market Analyst,
+     Executive Summary, Competitor Intelligence, News Sentiment) using Gemini 2.5 Flash;
+     integrated 10 Google Cloud services including Vertex AI Search (RAG), Natural Language API,
+     Vertex AI Embeddings, BigQuery, and Secret Manager.
+   - Built a Deal Intelligence Layer — Investment Score (0–100, A+ to F grade),
+     NL API sentiment, startup similarity via Vertex Embeddings, and Document AI pitch deck parser.
+
+2. Yojna Setu — AI Government Scheme Assistant  [2026]
+   Stack: Gemini 2.0 Flash, LangChain, ChromaDB, React, Sarvam AI, Whisper
+   - Conversational AI covering 419 government schemes across 22 Indian languages;
+     multi-turn eligibility agent using LangChain + ChromaDB RAG dynamically re-ranks
+     schemes by eligibility score and auto-generates document checklists.
+   - Bidirectional voice pipeline (Sarvam STT/TTS + Whisper fallback) with auto regional
+     dialect detection and a PII masker intercepting Aadhaar, PAN, and phone numbers
+     before LLM calls.
+
+3. TheUIStrikesBack — AI Healthcare Platform  [Jan – Feb 2026]
+   Stack: Next.js 15, TypeScript, Tailwind CSS, Tambo AI SDK
+   - Built an AI-powered healthcare platform using Tambo AI SDK to orchestrate autonomous
+     agents for real-time clinical summarization and analytics; achieved 98/100 Lighthouse score.
+   - Designed and standardized a reusable component library in Next.js 15 and Tailwind CSS,
+     reducing review cycles and improving maintainability across the team.
+
+4. SignEase — ASL-to-Text Accessibility System  [Oct – Nov 2025]
+   Stack: PyTorch, FastAPI, MediaPipe
+   - Real-time ASL-to-text system; optimized PyTorch inference reducing latency by 300ms,
+     achieving 95% accuracy and load-tested to 50 concurrent users via FastAPI.
+   - Computer vision pipeline using MediaPipe hand landmarks for feature extraction;
+     implemented model versioning and staged release practices.
+
+5. Car Damage Detection System  [Jan 2026]
+   Stack: TensorFlow, ResNet50, FastAPI
+   - Fine-tuned ResNet50 via transfer learning achieving 92% precision; served as a FastAPI
+     microservice with 100+ images per second throughput for insurance claim automation.
+
+---
+
+ACHIEVEMENTS & CERTIFICATIONS:
+
+Hackathons:
+- Google Cloud Gen AI Academy APAC 2026 — Top 100 across Asia; built and deployed VEDA,
+  a 6-agent M&A due diligence system on 10 Google Cloud services.
+- Delivered 3+ MVPs in 24-hour generative AI hackathons (2025–2026).
+
+Competitive Coding:
+- LeetCode — solved 400+ problems; ranked in the top 15% globally.
+
+Certifications:
+- AWS AI Practitioner (2026)
+- AWS Cloud Practitioner (2026)
+- Python, SQL and Machine Learning — Codebasics (2025)

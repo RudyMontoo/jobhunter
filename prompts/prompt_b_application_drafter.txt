@@ -1,0 +1,26 @@
+Save this as a Hermes skill named draft-application.
+
+When I reply "apply to #N", do the following for role #N from this morning's list:
+
+1. Use TinyFish Fetch on the role URL to get the full JD.
+
+2. Rewrite my resume bullets to mirror the JD's language and emphasized
+   skills. Keep all bullets truthful — don't invent experience.
+   Output as `resume_<company>.md`.
+
+3. Draft a one-page cover letter:
+   - Open with the specific reason this role fits (not generic)
+   - Two short paragraphs: relevant experience, why this company
+   - Close with a clear ask
+   Output as `cover_letter_<company>.md`.
+
+4. Extract from the JD page:
+   - The application URL (or careers email)
+   - Any hiring manager / recruiter name mentioned in the posting
+   - Any "for questions, contact X" line
+   Output as `application_info.txt`.
+
+5. Save all three files to ~/job-applications/<company>-<date>/.
+   Telegram me the folder path.
+
+I will review everything and submit manually.

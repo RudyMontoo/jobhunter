@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────
+#  Target Job/Internship Boards — VERIFIED working with TinyFish
+# ─────────────────────────────────────────────
+
+# ── Internshala — India's #1 internship board ──
+https://internshala.com/internships/computer-science-internship/
+https://internshala.com/internships/machine-learning-internship/
+https://internshala.com/internships/web-development-internship/
+https://internshala.com/internships/python-internship/
+https://internshala.com/internships/artificial-intelligence-internship/
+
+# ── Wellfound (AngelList) — best startup internships ──
+https://wellfound.com/role/l/software-engineer/india
+https://wellfound.com/role/l/machine-learning-engineer/india
+https://wellfound.com/role/l/backend-engineer/india
+
+# ── YC Work at a Startup ──
+https://www.workatastartup.com/jobs?role=eng&yoe_min=0&yoe_max=0&jobType=internship
+https://www.ycombinator.com/jobs?categories=Engineering
+
+# ── Google Careers (entry level) ──
+https://careers.google.com/jobs/results/?distance=50&employment_type=INTERN
+
+# ── Indian product companies ──
+https://razorpay.com/jobs/
+https://groww.in/careers
+https://careers.phonepe.com/
